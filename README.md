@@ -78,5 +78,5 @@ Ensure you have an active internet connection.
 
 **🙏 Acknowledgements**
 
-Special thanks to Oasis Infobyte for giving me the opportunity to work on this task as part of my Remote Internship in Python Programming.
+Special thanks to **Oasis Infobyte** for giving me the opportunity to work on this task as part of my Remote Internship in Python Programming.
 
