@@ -36,17 +36,16 @@ This application provides real-time weather information for multiple cities, wit
 ## 📥 Installation & Usage
 
 1. **Clone this repository**
-   git clone https://github.com/your-username/basic-weather-app.git
-   cd basic-weather-app
-
-2. **Install dependencies**
+   https://github.com/msameeerrr/Oasis-InfoByte-Python-Task-3.git
+   
+3. **Install dependencies**
    pip install requests pillow
 
-3. **Get your free API key**
+4. **Get your free API key**
    Sign up at OpenWeatherMap
    Copy your API key and replace it in the code.
 
-4. **Run the application**
+5. **Run the application**
    python basic_weather_app.py
 
 **💡 How It Works**
